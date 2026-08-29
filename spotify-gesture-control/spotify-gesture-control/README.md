@@ -22,7 +22,7 @@ Control Spotify with hand gestures via your webcam — no touching required.
 ### 1 — Clone / download the project
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/KhushiOjha2007/practice2.0.git>
 cd spotify-gesture-control
 ```
 
